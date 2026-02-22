@@ -1,0 +1,126 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Special+Gothic+Condensed+One&display=swap');
+
+*
+{
+ font-family: 'Roboto', sans-serif;
+}
+
+body
+{   margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 60px 1fr 50px;
+
+    grid-template-areas:  
+  "navbar navbar"
+  "asidebar main"
+  "footer footer" ;
+}
+
+.navbar
+{display: grid;
+ grid-area: navbar;
+ place-items: center;
+ background-color: rgb(199, 77, 77);
+ 
+}
+
+.navbar h1
+{ margin: 0;
+ font-size: 1.5rem;
+ font-weight: 450;
+ color: rgb(238, 228, 172);
+}
+
+.main-content
+{ display: contents;    
+}
+
+
+
+.aside-bar
+{
+ display: grid;
+ grid-area: asidebar;
+ padding: 1rem;
+ background-color: #f0f0f0;
+}
+.container-aside
+{
+    display: flex;
+    flex-direction: column;
+}
+.container-aside h2
+{
+ margin: 0.5rem;
+ font-weight: 500;
+ font-size: 1.3rem;
+}
+.container-aside ul
+{ color: rgb(73, 70, 70);
+    font-weight: 200;
+}
+.grid-container
+{
+    display: grid;
+    grid-area: main;
+    grid-template-columns: repeat(3,1fr) ;
+    gap: 2rem;
+    row-gap: 10px;
+    background-color: #f0f0f0 ;
+    padding: 2rem;
+}
+
+.grid-item
+{
+ display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 1rem;
+   background-color: white;
+   padding-bottom: 0;
+   padding-left: 0;
+   padding-right: 0;
+   
+}
+
+.grid-item img
+{
+ width: 150px;
+ height: 200px;
+ object-fit: cover;
+}   
+.grid-item h3
+{
+ margin: 0.5rem;
+ font-weight: 480;
+}
+.grid-item p
+{
+ margin: 0.5rem; 
+}
+
+.grid-item button
+{
+width: 100%;
+ background-color: rgb(199, 77, 77);
+ cursor: pointer;
+color: white;
+margin-top: auto;
+padding: 0.75rem;
+border: none;
+font-size: 0.9rem;
+border-radius: 0;
+}
+
+.footer
+{
+ display: grid;
+    grid-area: footer;
+ place-items: center;
+ background-color:rgb(199, 77, 77)  ;
+color: white;
+}
